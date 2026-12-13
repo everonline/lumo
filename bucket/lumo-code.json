@@ -1,5 +1,5 @@
 {
-    "version": "0.6.6",
+    "version": "0.6.7",
     "description": "Lumo Code - Proton's private coding assistant for the terminal",
     "homepage": "https://lumo.proton.me/download",
     "license": "GPL-3.0-only",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://lumo.protondownload.com/code/0.6.6/lumo-x86_64-pc-windows-msvc.zip",
-            "hash": "8f95b52fb708d3748d473263bfd175315f93693bd025009df0a4ac7f8e84d4ac"
+            "url": "https://lumo.protondownload.com/code/0.6.7/lumo-x86_64-pc-windows-msvc.zip",
+            "hash": "7362d2368ef0ff95a33034523adb36ea3f80e4af2a8adb6dbe41a3a3d04372f6"
         },
         "arm64": {
-            "url": "https://lumo.protondownload.com/code/0.6.6/lumo-x86_64-pc-windows-msvc.zip",
-            "hash": "8f95b52fb708d3748d473263bfd175315f93693bd025009df0a4ac7f8e84d4ac"
+            "url": "https://lumo.protondownload.com/code/0.6.7/lumo-x86_64-pc-windows-msvc.zip",
+            "hash": "7362d2368ef0ff95a33034523adb36ea3f80e4af2a8adb6dbe41a3a3d04372f6"
         }
     },
     "bin": "lumo.exe",
